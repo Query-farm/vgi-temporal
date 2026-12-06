@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1 (2026-12-06)
+
+- Dependency updates:
+  - Bump the actions group with 3 updates (#7)
+  - Bump the go group with 3 updates (#8)
+
 ## 0.1.1 (2026-11-16)
 
 - Bump vgi-go to 0.42.2.
