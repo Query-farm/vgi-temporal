@@ -8,10 +8,10 @@ require (
 	github.com/Query-farm/vgi-go v0.44.2
 	github.com/Query-farm/vgi-rpc-go v0.38.1
 	github.com/apache/arrow-go/v18 v18.9.0
-	go.temporal.io/api v1.64.4
-	google.golang.org/grpc v1.85.0
+	go.temporal.io/api v1.64.5
+	google.golang.org/grpc v1.85.1
 	google.golang.org/protobuf v1.36.12
-	modernc.org/sqlite v1.61.1
+	modernc.org/sqlite v1.64.0
 )
 
 require (
@@ -51,7 +51,7 @@ require (
 	haybarn-extensions.query.farm/go/libhaybarn/linux-amd64 v0.20001.0-rc.3 // indirect
 	haybarn-extensions.query.farm/go/libhaybarn/linux-arm64 v0.20001.0-rc.3 // indirect
 	haybarn-extensions.query.farm/go/libhaybarn/windows-amd64 v0.20001.0-rc.3 // indirect
-	modernc.org/libc v1.79.0 // indirect
+	modernc.org/libc v1.80.1 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.12.1 // indirect
 )
